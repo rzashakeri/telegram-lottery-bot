@@ -1,0 +1,16 @@
+{
+  "name": "telegram-lottery-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for lottery/raffle among group members",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
